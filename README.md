@@ -1,2 +1,2 @@
-# booking
-booking
+# booking-system
+booking-system
