@@ -1,2 +1,2 @@
-# nail-booking
-nail-booking
+# booking
+booking
